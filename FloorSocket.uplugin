@@ -3,7 +3,7 @@
 	"Version": 1,
 	"VersionName": "1.0.0",
 	"FriendlyName": "FloorSocket",
-	"Description": "",
+	"Description": "Power Outlets that snap to the floor (and go through it)!",
 	"Category": "Modding",
 	"CreatedBy": "voxnor",
 	"CreatedByURL": "",
